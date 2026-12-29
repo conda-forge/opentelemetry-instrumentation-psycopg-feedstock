@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.67b1"
+  version: "0.67b2"
 
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-psycopg/opentelemetry_instrumentation_psycopg-${{ version }}.tar.gz
-  sha256: 382ba6d05a78a8d3fc566059c1fc23f8c3316db40daae9057c881d06e9a1509f
+  sha256: 3937c101722e2d666c8f6296350ff63101ac35755cbe72b783c05cb7e8f96a94
 
 build:
   number: 0
